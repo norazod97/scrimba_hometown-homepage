@@ -73,14 +73,23 @@ h3 {
     margin-top: 40px;
 }
 
-.activity-images > * {
+.activity {
     flex: 1;
-    min-width: 0;
 }
 
-.activity-images a img {
+.activity img {
     display: block;
     width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.activity p {
+    margin: 16px 0 0;
+}
+
+.activity a {
+    color: var(--dark-blue);
 }
 
 /* GUIDE SECTION */
