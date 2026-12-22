@@ -111,6 +111,23 @@ h3 {
     border: 8px solid var(--light-blue);
 }
 
+/* PHOTO CREDITS */
+.credits {
+    padding: 24px;
+    font-size: 16px;
+    text-align: center;
+    color: var(--light);
+    background-color: var(--dark-blue);
+}
+
+.credits p {
+    margin: 0;
+}
+
+.credits a {
+    color: var(--aqua);
+}
+
 /* Small screens: stack everything in one column */
 @media (max-width: 700px) {
     .activity-images,
