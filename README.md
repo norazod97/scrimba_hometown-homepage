@@ -15,4 +15,8 @@ Open `index.html` in a browser to see it.
 
 Galleria Vittorio Emanuele II photo by [Alessandro Rossi](https://unsplash.com/photos/the-ceiling-of-a-building-with-a-glass-dome-7DMhEQQqKsM) on Unsplash.
 
-Naviglio della Martesana photo: [Concesa Martesana](https://commons.wikimedia.org/wiki/File:Concesa_Martesana2.JPG) by MarkusMark, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+From Wikimedia Commons, resized:
+
+- [HangarBicocca](https://commons.wikimedia.org/wiki/File:Milano_-_HangarBicocca_-_Sosta.jpg) by Silvana Gallio, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Naviglio della Martesana](https://commons.wikimedia.org/wiki/File:Concesa_Martesana2.JPG) by MarkusMark, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [Risotto alla milanese con ossobuco](<https://commons.wikimedia.org/wiki/File:Risotto_alla_milanese_con_ossobuco_di_vitello_piemontese_(4520611482).jpg>) by Micaela & Massimo, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
