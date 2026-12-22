@@ -92,6 +92,11 @@ h3 {
     color: var(--dark-blue);
 }
 
+.activity .photo-credit {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
 /* GUIDE SECTION */
 .guide {
     display: flex;
@@ -120,7 +125,7 @@ h3 {
     border: 8px solid var(--light-blue);
 }
 
-/* PHOTO CREDITS */
+/* HERO PHOTO CREDIT */
 .credits {
     padding: 24px;
     font-size: 16px;
